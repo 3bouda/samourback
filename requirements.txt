@@ -1,0 +1,19 @@
+# Core FastAPI + server
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+
+# Supabase client (for auth + database)
+supabase>=2.0.0
+
+# Transformers for BLIP image captioning
+transformers>=4.44.0
+torch>=2.3.0          # CPU version is fine for most cases
+pillow>=10.0.0        # PIL fork for image processing
+torchvision
+accelerate
+# Optional but very useful
+python-multipart>=0.0.9     # Required for file uploads in FastAPI
+pydantic>=2.8.0             # Usually already pulled by FastAPI
+
+# Development / debugging
+python-dotenv>=1.0.0        # If you use .env file for secrets

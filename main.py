@@ -8,10 +8,9 @@ import torch  # optional but useful for device
 
 app = FastAPI(title="Image Captioning API", description="Local BLIP-based image-to-text service")
 
-# Very permissive CORS (fine for local/dev; restrict in production!)
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],           # ← change to your Angular frontend URL in prod
+    allow_origins=["*"],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
